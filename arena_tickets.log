@@ -1,0 +1,6 @@
+2026-06-10 21:25:21,206 - INFO - User viewed ticket list.
+2026-06-10 21:26:13,539 - INFO - Booked new ticket 5 for k
+2026-06-10 21:26:29,610 - INFO - User viewed ticket list.
+2026-06-10 21:26:54,537 - WARNING - Ticket 5 has been cancelled.
+2026-06-10 21:29:17,321 - INFO - Revenue report generated. Total: 1000.0
+2026-06-10 21:29:22,686 - INFO - Ticket management system closed.
